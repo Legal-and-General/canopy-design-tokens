@@ -622,7 +622,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -1441,7 +1441,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -2260,7 +2260,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -3079,7 +3079,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -3898,7 +3898,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -4716,7 +4716,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -5534,7 +5534,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -6353,7 +6353,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -7172,7 +7172,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -7990,7 +7990,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -8808,7 +8808,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -9627,7 +9627,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -10446,7 +10446,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -11264,7 +11264,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
@@ -12082,7 +12082,7 @@
   --modal-max-width: 18rem;
   --modal-min-width: 18rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-padding-x: 1.75rem;
   --modal-padding-y: 1.25rem;
   --notice-content-gap: 1rem;
