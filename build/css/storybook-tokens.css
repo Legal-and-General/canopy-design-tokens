@@ -1055,7 +1055,7 @@
    * @tokens Foundations
    * @presenter Opacity
    */
-  --modal-overlay-opacity: 3.125rem; /* Opacity of the background colour of the modal overlay */
+  --modal-overlay-opacity: 50%; /* Opacity of the background colour of the modal overlay */
 
   /**
    * @tokens Typography
@@ -2258,7 +2258,7 @@
    * @tokens Modal Overlay
    * @presenter Opacity
    */
-  --modal-overlay-opacity: 3.125rem; /* Opacity of the background colour of the modal overlay */
+  --modal-overlay-opacity: 50%; /* Opacity of the background colour of the modal overlay */
 
   /**
    * @tokens Notice

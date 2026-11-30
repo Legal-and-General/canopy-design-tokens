@@ -325,6 +325,7 @@ module.exports = {
           // Exclude boolean values
           if (typeof token.value !== 'number') return false;
           if (token.type === 'boolean') return false;
+          if (token.type === 'opacity') return true;
 
           // Check if the token path contains size-related keywords
           const pathString = token.path.join('-').toLowerCase();
@@ -362,6 +363,7 @@ module.exports = {
           );
         },
         transform: function (token) {
+          if (token.type === 'opacity') return `${token.value}%`;
           // Convert px to rem (assuming 16px base)
           return formatLayoutSize(token.value);
         },

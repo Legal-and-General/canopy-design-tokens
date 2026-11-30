@@ -963,7 +963,7 @@
   --notice-content-gap: 1rem;
   --notice-pictogram-size: 5rem;
   --modal-overlay-background-colour: #000000;
-  --modal-overlay-opacity: 3.125rem;
+  --modal-overlay-opacity: 50%;
   --modal-background-colour: #ffffff;
   --modal-border-colour: #d3d3d3;
   --modal-border-radius: 1.75rem;

@@ -239,6 +239,9 @@ function getTokenType(variable) {
     case 'COLOR':
       return 'color';
     case 'FLOAT':
+      if (name.includes('opacity') || (variable.scopes || []).includes('OPACITY')) {
+        return 'opacity';
+      }
       if (name.includes('font') && name.includes('size')) {
         return 'fontSizes';
       } else if (name.includes('font') && name.includes('weight')) {
