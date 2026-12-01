@@ -1,6 +1,6 @@
 {
   "$description": "Design tokens from Component themes collection",
-  "$timestamp": "2026-11-30T12:03:12.817Z",
+  "$timestamp": "2026-12-01T09:15:16.377Z",
   "inline-message": {
     "padding-x": {
       "Neutral": {
@@ -66311,21 +66311,65 @@
         "Blue": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Green": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Red": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Yellow": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         }
       },
@@ -66333,21 +66377,65 @@
         "Blue": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Green": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Red": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Yellow": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         }
       },
@@ -66355,21 +66443,65 @@
         "Blue": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Green": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Red": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Yellow": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         }
       },
@@ -66377,21 +66509,65 @@
         "Blue": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Green": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Red": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Yellow": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 341,
+                "lg": 464,
+                "xl": 552,
+                "xxl": 600
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         }
       }
@@ -66401,21 +66577,65 @@
         "Blue": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Green": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Red": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Yellow": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         }
       },
@@ -66423,21 +66643,65 @@
         "Blue": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Green": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Red": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Yellow": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         }
       },
@@ -66445,21 +66709,65 @@
         "Blue": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Green": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Red": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Yellow": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         }
       },
@@ -66467,21 +66775,65 @@
         "Blue": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Green": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Red": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         },
         "Yellow": {
           "value": 288,
           "type": "sizing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 288,
+                "md": 465,
+                "lg": 629,
+                "xl": 746,
+                "xxl": 810
+              }
+            }
+          },
           "description": "Minimum width a modal can be in columns"
         }
       }

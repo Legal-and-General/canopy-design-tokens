@@ -1096,11 +1096,34 @@
   --link-group-gap: 1rem;
 }
 
+@media (min-width: 48rem) {
+  :root {
+    --modal-min-width: 21.3125rem;
+    --modal-max-width: 29.0625rem;
+  }
+}
+
 @media (min-width: 64rem) {
   :root {
     --content-area-padding-x: 2rem;
     --content-area-padding-y: 1.5rem;
     --content-area-border-radius: 2rem;
     --content-area-gap: 2rem;
+    --modal-min-width: 29rem;
+    --modal-max-width: 39.3125rem;
+  }
+}
+
+@media (min-width: 80rem) {
+  :root {
+    --modal-min-width: 34.5rem;
+    --modal-max-width: 46.625rem;
+  }
+}
+
+@media (min-width: 90rem) {
+  :root {
+    --modal-min-width: 37.5rem;
+    --modal-max-width: 50.625rem;
   }
 }
