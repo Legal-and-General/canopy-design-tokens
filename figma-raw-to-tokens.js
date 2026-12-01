@@ -551,12 +551,18 @@ function addResponsiveLayoutValues(
   context,
 ) {
   const componentName = variable.name.split('/')[0];
-  if (componentName !== 'content-area') return;
+  const variableName = variable.name.split('/').at(-1);
+  const isModalWidth =
+    componentName === 'modal' && ['min-width', 'max-width'].includes(variableName);
+  if (componentName !== 'content-area' && !isModalWidth) return;
 
-  const isSpacingOrRadius =
-    ['spacing', 'borderRadius'].includes(token.type) ||
-    variable.name.split('/').some((part) => ['gap', 'gutter'].includes(part));
-  if (!isSpacingOrRadius || variable.resolvedType !== 'FLOAT') return;
+  if (!isModalWidth) {
+    const isSpacingOrRadius =
+      ['spacing', 'borderRadius'].includes(token.type) ||
+      variable.name.split('/').some((part) => ['gap', 'gutter'].includes(part));
+    if (!isSpacingOrRadius) return;
+  }
+  if (variable.resolvedType !== 'FLOAT') return;
   if (!value || value.type !== 'VARIABLE_ALIAS') return;
 
   const layoutValues = Object.fromEntries(
