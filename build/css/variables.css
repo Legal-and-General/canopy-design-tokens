@@ -1109,8 +1109,11 @@
     --content-area-padding-y: 1.5rem;
     --content-area-border-radius: 2rem;
     --content-area-gap: 2rem;
+    --modal-border-radius: 2rem;
     --modal-min-width: 29rem;
     --modal-max-width: 39.3125rem;
+    --modal-padding-x: 2rem;
+    --modal-padding-y: 1.5rem;
   }
 }
 

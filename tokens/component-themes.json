@@ -1,6 +1,6 @@
 {
   "$description": "Design tokens from Component themes collection",
-  "$timestamp": "2026-12-01T09:15:16.377Z",
+  "$timestamp": "2026-12-02T07:53:52.708Z",
   "inline-message": {
     "padding-x": {
       "Neutral": {
@@ -65951,21 +65951,65 @@
         "Blue": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Green": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Red": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Yellow": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         }
       },
@@ -65973,21 +66017,65 @@
         "Blue": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Green": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Red": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Yellow": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         }
       },
@@ -65995,21 +66083,65 @@
         "Blue": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Green": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Red": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Yellow": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         }
       },
@@ -66017,21 +66149,65 @@
         "Blue": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Green": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Red": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         },
         "Yellow": {
           "value": 28,
           "type": "borderRadius",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Border radius of a modal"
         }
       }
@@ -66843,21 +67019,65 @@
         "Blue": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Green": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Red": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Yellow": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         }
       },
@@ -66865,21 +67085,65 @@
         "Blue": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Green": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Red": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Yellow": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         }
       },
@@ -66887,21 +67151,65 @@
         "Blue": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Green": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Red": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Yellow": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         }
       },
@@ -66909,21 +67217,65 @@
         "Blue": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Green": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Red": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         },
         "Yellow": {
           "value": 28,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 28,
+                "md": 28,
+                "lg": 32,
+                "xl": 32,
+                "xxl": 32
+              }
+            }
+          },
           "description": "Modal padding left and right"
         }
       }
@@ -66933,21 +67285,65 @@
         "Blue": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Green": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Red": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Yellow": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         }
       },
@@ -66955,21 +67351,65 @@
         "Blue": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Green": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Red": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Yellow": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         }
       },
@@ -66977,21 +67417,65 @@
         "Blue": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Green": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Red": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Yellow": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         }
       },
@@ -66999,21 +67483,65 @@
         "Blue": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Green": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Red": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         },
         "Yellow": {
           "value": 20,
           "type": "spacing",
+          "$extensions": {
+            "canopy": {
+              "layoutValues": {
+                "sm": 20,
+                "md": 20,
+                "lg": 24,
+                "xl": 24,
+                "xxl": 24
+              }
+            }
+          },
           "description": "Modal padding top and bottom"
         }
       }
